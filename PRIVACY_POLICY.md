@@ -3,7 +3,7 @@
 **Effective Date:** December 30, 2026  
 **Package:** `app.siriri.music`  
 **Developer:** Bishal Majhi  
-**Contact:** bishalmajhi977@gmail.com
+**Contact:** siriricreative@gmail.com
 
 Siriri Music is a local, privacy-first Android music player built so your audio library stays on your device. We do not operate user accounts, analytics servers, or cloud music storage, and the app does **not** include music downloading or BitTorrent/peer-to-peer features.
 
@@ -30,4 +30,4 @@ All app-private data (library index, preferences, and cached artwork) is deleted
 Siriri Music is not directed to children under 13 and does not knowingly collect personal information from children.
 
 ## 6. Contact
-For privacy questions or requests, email **bishalmajhi977@gmail.com**.
+For privacy questions or requests, email **siriricreative@gmail.com**.
